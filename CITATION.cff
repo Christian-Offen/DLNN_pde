@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it using the metadata below."
+title: "Learning of discrete models of variational PDEs from data"
+authors:
+  - family-names: Offen
+    given-names: Christian
+    orcid: "https://orcid.org/0000-0002-5940-8057"
+preferred-citation:
+  type: article
+  title: "Learning of discrete models of variational PDEs from data"
+  authors:
+    - family-names: Offen
+      given-names: Christian
+      orcid: "https://orcid.org/0000-0002-5940-8057"
+    - family-names: Ober-Blöbaum
+      given-names: Sina
+  journal: Chaos
+  volume: 34
+  issue: 1
+  start: "013104"
+  year: 2024
+  doi: "10.1063/5.0172287"
